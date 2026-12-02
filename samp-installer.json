@@ -1,0 +1,14 @@
+
+{
+  "schemaVersion": 1,
+  "product": "SA-MP Client",
+  "version": "0.3.7-R5",
+  "compatibleGameVersion": "GTA San Andreas 1.0 US/EU",
+  "fileName": "sa-mp-0.3.7-R5-3-install.exe",
+  "downloadUrl": "https://files.samp-sc.com/downloader.php?filename=sa-mp-0.3.7-R5-3-install.exe",
+  "sha256": "",
+  "architecture": "x86",
+  "installMode": "official-installer",
+  "requiresExistingGame": true,
+  "automaticInstall": false
+}
