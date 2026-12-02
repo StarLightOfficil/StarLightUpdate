@@ -1,0 +1,23 @@
+
+{
+  "news": [
+    {
+      "id": 1,
+      "title": "Welcome to StarLight Roleplay",
+      "description": "Welcome to our server! Get ready for an amazing roleplay experience.",
+      "date": "2026-12-02",
+      "type": "announcement",
+      "image": "",
+      "link": "https://discord.gg/7wfR2hpfA3"
+    },
+    {
+      "id": 2,
+      "title": "Server Opening Soon",
+      "description": "Stay tuned for the official opening date.",
+      "date": "2026-12-02",
+      "type": "event",
+      "image": "",
+      "link": "https://discord.gg/7wfR2hpfA3"
+    }
+  ]
+}
