@@ -10,8 +10,19 @@
       "image": "",
       "link": "https://discord.gg/7wfR2hpfA3"
     },
-    {
+
+      {
       "id": 2,
+      "title": "Dont Forget",
+      "description": "Dont Forget Join Our Discord For More Exp And Update.",
+      "date": "2026-12-02",
+      "type": "announcement",
+      "image": "",
+      "link": "https://discord.gg/7wfR2hpfA3"
+    },
+    
+    {
+      "id": 3,
       "title": "Server Opening Soon",
       "description": "Stay tuned for the official opening date.",
       "date": "2026-12-02",
